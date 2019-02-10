@@ -5,11 +5,27 @@ and has issue downloading package from ssl
 
 first you need to install setuptools
 otherwise you will see this error:
+
+----
 $ python setup.py install
+
+----
+----
 Traceback (most recent call last):
+
+----
+----
   File "setup.py", line 6, in <module>
+
+----
+----
     from setuptools import find_packages, setup
+
+----
+----
 ImportError: No module named setuptools
+
+----
 
 first you download setuptools-33.1.1.zip
 the extract 
