@@ -38,18 +38,23 @@ Finished processing dependencies for pip==19.0.2
 $pip list
 ----
 
-once you want to install a pip package - for example "pressagio"
-just download the package "pressagio-master"
+once you want to install a pip package - for example "cobe"
+just download the package "cobe-master"
 extract it and then use this command line:
+----
 $ pip install cobe-master/
+----
 
 make sure the package is installed
+----
 $pip list
-
+----
 or open python 
+----
 $ python 
 Python 2.7.6 (v2.7.6:3a1db0d2747e, Nov 10 2013, 00:18:52) 
 [GCC 4.0.1 (Apple Inc. build 5493)] on darwin
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import cobe
 >>> help(cobe)
+----
