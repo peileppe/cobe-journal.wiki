@@ -8,44 +8,35 @@ otherwise you will see this error:
 
 ----
 $ python setup.py install
-
-----
-----
 Traceback (most recent call last):
-
-----
-----
   File "setup.py", line 6, in <module>
-
-----
-----
     from setuptools import find_packages, setup
-
-----
-----
 ImportError: No module named setuptools
 
 ----
 
-first you download setuptools-33.1.1.zip
-the extract 
+Download setuptools-33.1.1.zip
+then extract 
+----
 cd ../setuptools-33.1.1
 $sudo python setup.py install
-
 [...]
 Installed /Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/setuptools-33.1.1-py2.7.egg
 Processing dependencies for setuptools==33.1.1
 Finished processing dependencies for setuptools==33.1.1
+----
 
-you have to download:
+Then download:
 - pip from the pip-19.0.2.tar.gz
 then type this from the command line
+----
 cd ./pip-19.0.2 user$ python setup.py install 
 [...]
 Installed /Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/pip-19.0.2-py2.7.egg
 Processing dependencies for pip==19.0.2
 Finished processing dependencies for pip==19.0.2
 $pip list
+----
 
 once you want to install a pip package - for example "pressagio"
 just download the package "pressagio-master"
